@@ -19,7 +19,7 @@ methods across 10 SKUs, 4 global regions, and 5 product categories over 24 month
 ![Excel Dashboard](images/Excel_Dashboard.png)
 
 ### Python Analysis
-![Python Analysis](images/python_work.png)
+![Python Analysis](images/Python_work.png)
 
 ---
 
