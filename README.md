@@ -10,16 +10,16 @@ methods across 10 SKUs, 4 global regions, and 5 product categories over 24 month
 ## 🖥️ Dashboard Preview
 
 ### Power BI — Overview Page
-![Overview Dashboard](images/overview_dashboard.png)
+![Overview Dashboard](images/PowerBI_Dashboard_1.png)
 
 ### Power BI — Regional Analysis
-![Regional Analysis](images/regional_analysis.png)
+![Regional Analysis](images/PowerBI_Dashboard_2.png)
 
 ### Excel Dashboard
-![Excel Dashboard](images/excel_dashboard.png)
+![Excel Dashboard](images/Excel_Dashboard.png)
 
 ### Python Analysis
-![Python Analysis](images/python_analysis.png)
+![Python Analysis](images/python_work.png)
 
 ---
 
